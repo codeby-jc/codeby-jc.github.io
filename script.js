@@ -246,7 +246,6 @@ copyEmailButton.addEventListener("click", async () => {
 // VISUALIZAR E BAIXAR CURRÍCULO
 // ==========================================
 
-const botaoCurriculo = document.getElementById("baixar-curriculo");
 
 if (botaoCurriculo) {
     botaoCurriculo.addEventListener("click", () => {
