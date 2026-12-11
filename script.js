@@ -242,22 +242,3 @@ copyEmailButton.addEventListener("click", async () => {
     }
 
 });
-// ==========================================
-// VISUALIZAR E BAIXAR CURRÍCULO
-// ==========================================
-
-
-if (botaoCurriculo) {
-    botaoCurriculo.addEventListener("click", () => {
-
-        const download = document.createElement("a");
-
-        download.href = botaoCurriculo.href;
-        download.download = "Joao-Carlos-Curriculo.pdf";
-
-        document.body.appendChild(download);
-        download.click();
-        download.remove();
-
-    });
-}
